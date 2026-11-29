@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="116">
+    <author>FS Modding</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Instant Train Hire</en>
+        <ro>Inchiriere Tren Instant</ro>
+        <de>Sofort Zug mieten</de>
+        <fr>Location de train instantanee</fr>
+    </title>
+    <description>
+        <en>When you rent a train, it appears instantly at the station instead of driving over from the other end of the map. Works on the rent trigger, no extra keys.</en>
+        <ro>Cand inchiriezi un tren, apare instant in statie in loc sa vina de la celalalt capat al hartii. Functioneaza direct pe triggerul de inchiriat.</ro>
+        <de>Wenn du einen Zug mietest, erscheint er sofort am Bahnhof, statt vom anderen Ende der Karte anzufahren.</de>
+        <fr>Quand vous louez un train, il apparait instantanement en gare au lieu de venir de l'autre bout de la carte.</fr>
+    </description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/InstantTrainHire.lua"/>
+    </extraSourceFiles>
+</modDesc>
